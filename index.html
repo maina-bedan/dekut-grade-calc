@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit Marks & Grade Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Unit Marks &amp; Grade Calculator</h1>
+      <p class="subtitle">CAT (out of 30) + Exam (out of 70) = Total (100%)</p>
+    </header>
+
+    <section class="summary-card" aria-live="polite">
+      <div>
+        <span class="label">Semester Average</span>
+        <strong id="overall-average" class="big-value">--</strong>
+      </div>
+      <div>
+        <span class="label">Overall Grade</span>
+        <strong id="overall-grade" class="big-value">--</strong>
+      </div>
+      <div class="actions">
+        <button type="button" id="sample-btn" class="btn btn-secondary">Load Sample Semester</button>
+        <button type="button" id="reset-btn" class="btn btn-ghost">Reset All</button>
+      </div>
+    </section>
+
+    <p id="error-banner" class="error-banner hidden" role="alert"></p>
+
+    <section id="units-list" class="units-list"></section>
+
+    <footer class="footer">
+      <p>Grading scale: A (70–100), B (60–69), C (50–59), D (40–49), E (&lt;40). Blank rows are ignored in the average.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
